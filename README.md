@@ -6,7 +6,7 @@
 
 ###
 
-<p align="left">I'm Abdelrahman a recent Computer Science graduate passionate about mobile app development. As a junior Flutter developer, I am excited to create cross-platform mobile applications that are visually appealing and provide a great user experience.</p>
+<p align="left">I'm Abdelrahman a recent Computer Science graduate passionate about mobile app development. As a Mid-Level Flutter developer, I am excited to create cross-platform mobile applications that are visually appealing and provide a great user experience.</p>
 
 ###
 
